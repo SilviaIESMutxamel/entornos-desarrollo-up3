@@ -1,0 +1,51 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+abstract class Videojuego {
+    - codigo: String
+    - titulo: String
+    - precio: double
+    - clasificacionEdad: int
+    + {abstract} calcularPrecioFinal(): double
+}
+class VideojuegoDigital {
+    - tamanoGB: double
+    + calcularPrecioFinal(): double
+    + descargar(): void
+}
+class VideojuegoFisico {
+    - unidadesDisponibles: int
+    - costeEnvio: double
+    + calcularPrecioFinal(): double
+}
+interface Descargable {
+    + descargar(): void
+}
+class Usuario {
+    - nombre: String
+    - correoElectronico: String
+    - contrasena: String
+    + registrarse(): void
+    + iniciarSesion(): boolean
+}
+class Pedido {
+    - numero: int
+    - fecha: LocalDate
+    - estado: String
+}
+class LineaPedido {
+    - cantidad: int
+    - precioUnitario: double
+}
+class ListaFavoritos {
+}
+Videojuego <|-- VideojuegoDigital
+Videojuego <|-- VideojuegoFisico
+VideojuegoDigital ..|> Descargable
+Usuario "1" -- "0..*" Pedido
+Pedido "1" *-- "1..*" LineaPedido
+LineaPedido "0..*" -- "1" Videojuego
+Usuario "1" -- "0..*" ListaFavoritos
+ListaFavoritos "0..*" o-- "0..*" Videojuego
+@enduml

@@ -1,0 +1,10 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class Factura {
+}
+class LineaFactura {
+}
+Factura "1" *-- "1..*" LineaFactura
+@enduml

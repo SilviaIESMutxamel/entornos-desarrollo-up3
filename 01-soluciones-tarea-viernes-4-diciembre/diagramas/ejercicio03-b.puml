@@ -1,0 +1,10 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class Equipo {
+}
+class Jugador {
+}
+Equipo "0..1" o-- "0..*" Jugador
+@enduml

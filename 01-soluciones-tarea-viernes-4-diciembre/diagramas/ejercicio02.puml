@@ -1,0 +1,28 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+abstract class ContenidoMultimedia {
+    - titulo: String
+    - duracion: int
+    + {abstract} reproducir(): void
+    + pausar(): void
+}
+class Cancion {
+    - artista: String
+    + reproducir(): void
+    + descargar(): void
+}
+class Podcast {
+    - presentador: String
+    + reproducir(): void
+    + descargar(): void
+}
+interface Descargable {
+    + descargar(): void
+}
+ContenidoMultimedia <|-- Cancion
+ContenidoMultimedia <|-- Podcast
+Cancion ..|> Descargable
+Podcast ..|> Descargable
+@enduml

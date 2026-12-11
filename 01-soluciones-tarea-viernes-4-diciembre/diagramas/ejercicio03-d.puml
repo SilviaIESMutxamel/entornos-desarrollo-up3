@@ -1,0 +1,11 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class Impresora {
+    + imprimir(doc: Documento): void
+}
+class Documento {
+}
+Impresora ..> Documento
+@enduml

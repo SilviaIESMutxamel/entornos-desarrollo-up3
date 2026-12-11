@@ -1,0 +1,10 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class Usuario {
+}
+class Perfil {
+}
+Usuario "1" -- "0..1" Perfil
+@enduml

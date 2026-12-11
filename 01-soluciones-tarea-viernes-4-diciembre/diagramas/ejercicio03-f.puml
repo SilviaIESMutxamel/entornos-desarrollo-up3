@@ -1,0 +1,13 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class ContenidoAudiovisual {
+}
+class Pelicula {
+}
+class Serie {
+}
+ContenidoAudiovisual <|-- Pelicula
+ContenidoAudiovisual <|-- Serie
+@enduml

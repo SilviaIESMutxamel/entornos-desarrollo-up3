@@ -1,0 +1,10 @@
+@startuml
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+class Proyecto {
+}
+class Alumno {
+}
+Proyecto "0..1" o-- "2..4" Alumno
+@enduml
