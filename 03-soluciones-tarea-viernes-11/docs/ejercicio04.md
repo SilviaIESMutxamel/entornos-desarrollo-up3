@@ -2,7 +2,7 @@
 
 [Consultar el enunciado](../../02-tarea-viernes-11/docs/ejercicio04.md)
 
-He agrupado en `Usuario` el nombre, el correo, la contraseña y el método `iniciarSesion()`. Como en la plataforma solo vamos a dar de alta administradores, profesores y estudiantes, he optado por hacerla abstracta.
+He agrupado en `Usuario` el nombre, el correo, la contraseña y el método `iniciarSesion()`. Como en la plataforma solo vamos a dar de alta administradores, profesores y estudiantes, he optado por hacerla abstracta. Aunque el enunciado no lo exige expresamente, considero que es la opción más adecuada, ya que no necesitamos crear objetos de tipo `Usuario` directamente.
 
 ![Ejercicio 4. Plataforma de formación](../img/ejercicio04.png)
 
