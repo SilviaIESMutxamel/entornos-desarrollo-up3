@@ -5,7 +5,11 @@
 
 Os dejo las soluciones de la tarea del viernes 11. Tened a mano vuestros diagramas y, antes de corregir nada, comprobad qué habéis hecho diferente y por qué.
 
-No hace falta que vuestro dibujo coincida con el mío. Si habéis planteado otra solución, volved al enunciado y comprobad si se cumplen todos los requisitos. En los ejercicios 5 y 8, eso sí, tenéis que explicar lo que aparece en el diagrama que os he dado.
+No hace falta que vuestro diagrama coincida exactamente con el mío. Puede haber otras soluciones igualmente válidas, siempre que respetéis los requisitos del enunciado, utilicéis correctamente la notación UML y sepáis justificar las decisiones que habéis tomado.
+
+En los ejercicios 5 y 8, eso sí, tenéis que interpretar los diagramas que os he dado.
+
+De cara al examen, lo importante no es memorizar estos diagramas, sino entender cómo se han resuelto y saber aplicar lo aprendido a otros enunciados.
 
 ## Ejercicios
 
