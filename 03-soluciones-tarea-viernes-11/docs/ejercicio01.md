@@ -12,6 +12,6 @@ Echad un ojo a los dos métodos que reciben el porcentaje de descuento. Si tené
 
 Fijaos también en el constructor. La clase tiene cuatro atributos, pero al crear la entrada solo le pasamos tres datos. ¿Dónde está el cuarto? En el propio constructor se asigna `false` a `utilizada`. Por eso no aparece entre los parámetros.
 
-Al pasar de Java a UML, respetad los nombres y los tipos del código original. En este caso, la firma de `validar` es `+ validar(): boolean`.
+Al pasar de Java a UML, respetad los nombres y los tipos del código original. En este caso, la representación completa del método es + validar(): boolean. Recordad que UML incluye la visibilidad, el nombre del método, los parámetros y el tipo de retorno.
 
 [Volver al índice](../README.md)
