@@ -72,4 +72,8 @@ Yo lo representaría mediante una **asociación**, ya que el museo organiza la e
 
 Es una **composición**. Cada línea pertenece a un único pedido (`1`) y desaparece al eliminarlo. El enunciado limita el número de líneas a diez y exige al menos una. Por tanto, junto a `Linea` escribimos `1..10`.
 
+
+En algunos casos, especialmente en los apartados A y G, podemos plantear diferentes tipos de relaciones. Lo importante es que la relación elegida sea coherente con el enunciado, que las multiplicidades sean correctas y que sepáis justificar vuestra decisión.
+
+
 [Volver al índice](../README.md)
