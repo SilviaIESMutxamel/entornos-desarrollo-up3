@@ -1,0 +1,7 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class Biblioteca
+class Libro
+Biblioteca "0..1" o-- "0..*" Libro : dispone de
+@enduml

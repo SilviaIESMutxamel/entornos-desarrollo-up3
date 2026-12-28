@@ -1,0 +1,8 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class Profesor
+class Curso
+Profesor "1" -- "0..*" Curso : crea
+Profesor "1..*" -- "0..*" Curso : imparte
+@enduml

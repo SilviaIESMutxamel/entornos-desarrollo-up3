@@ -1,0 +1,36 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+abstract class Usuario {
+  - login : String
+  - contrasena : String
+}
+class Administrador {
+  + registrarUsuario(usuario : Usuario) : void
+}
+class Editor {
+  + publicarEntrada(entrada : Entrada) : void
+}
+class Visitante {
+  + comentarEntrada(entrada : Entrada, texto : String) : void
+}
+class Autor {
+  + crearEntrada() : Entrada
+}
+class Entrada {
+  - titulo : String
+  - contenido : String
+}
+class Comentario {
+  - texto : String
+}
+Usuario <|-- Administrador
+Usuario <|-- Editor
+Usuario <|-- Visitante
+Editor <|-- Autor
+Editor "1" -- "0..*" Autor : supervisa
+Editor "0..1" -- "0..*" Entrada : publica
+Autor "0..1" -- "0..*" Entrada : crea
+Visitante "1" -- "0..*" Comentario : escribe
+Entrada "1" -- "0..*" Comentario : recibe
+@enduml

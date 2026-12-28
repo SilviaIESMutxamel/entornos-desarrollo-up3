@@ -1,0 +1,31 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+abstract class ObjetoPrestamo {
+  - id : String
+  - titulo : String
+  - autor : String
+}
+class Libro {
+  - numeroPaginas : int
+}
+class Disco {
+  - discografica : String
+}
+class Usuario {
+  - dni : String
+  - nombre : String
+}
+class Prestamo {
+  - fechaInicio : LocalDate
+  - fechaFin : LocalDate
+}
+ObjetoPrestamo <|-- Libro
+ObjetoPrestamo <|-- Disco
+Usuario "1" -- "0..*" Prestamo : solicita
+ObjetoPrestamo "1" -- "0..*" Prestamo : corresponde a
+note right of Usuario
+  {máximo 5 préstamos activos
+  simultáneamente}
+end note
+@enduml

@@ -1,0 +1,35 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+abstract class Vehiculo {
+  - matricula : String
+  - marca : String
+  - velocidadMaxima : double
+  {abstract} + calcularCoste(distancia : double) : double
+}
+class Coche {
+  - numeroPuertas : int
+  + calcularCoste(distancia : double) : double
+}
+class Camion {
+  - cargaMaxima : double
+  + calcularCoste(distancia : double) : double
+}
+class Motocicleta {
+  - cilindrada : int
+  + calcularCoste(distancia : double) : double
+}
+class CocheElectrico {
+  - capacidadBateria : double
+  + calcularCoste(distancia : double) : double
+  + recargar() : void
+}
+interface Recargable {
+  + recargar() : void
+}
+Vehiculo <|-- Coche
+Vehiculo <|-- Camion
+Vehiculo <|-- Motocicleta
+Coche <|-- CocheElectrico
+Recargable <|.. CocheElectrico
+@enduml

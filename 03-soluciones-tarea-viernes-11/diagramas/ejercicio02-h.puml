@@ -1,0 +1,7 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class Pedido
+class Linea
+Pedido "1" *-- "1..10" Linea : incluye
+@enduml

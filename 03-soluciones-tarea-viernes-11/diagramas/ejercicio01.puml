@@ -1,0 +1,15 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class EntradaCine {
+  - pelicula : String
+  - numeroButaca : int
+  - precio : double
+  - utilizada : boolean
+  + EntradaCine(pelicula : String, numeroButaca : int, precio : double)
+  + validar() : boolean
+  + aplicarDescuento(porcentaje : double) : void
+  - calcularPrecioFinal(porcentaje : double) : double
+  + consultarPrecio() : double
+}
+@enduml

@@ -1,0 +1,63 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+interface Identificable {
+  + generarTarjeta() : String
+}
+abstract class Trabajador {
+  - dni : String
+  - nombre : String
+  - telefono : String
+  - salario : double
+  {abstract} + calcularSalarioMensual() : double
+  + generarTarjeta() : String
+}
+class Monitor {
+  - especialidadDeportiva : String
+  + calcularSalarioMensual() : double
+}
+class Recepcionista {
+  - turno : String
+  + calcularSalarioMensual() : double
+}
+class TecnicoMantenimiento {
+  - areaEspecializacion : String
+  + calcularSalarioMensual() : double
+}
+class CentroDeportivo {
+  - nombre : String
+  - direccion : String
+}
+class FichaLaboral {
+  - numeroIdentificativo : String
+  - fechaIncorporacion : LocalDate
+}
+class Instalacion {
+  - codigo : String
+  - nombre : String
+  - capacidad : int
+}
+class Socio {
+  - dni : String
+  - nombre : String
+  - correoElectronico : String
+  + generarTarjeta() : String
+}
+class Actividad {
+  - codigo : String
+  - nombre : String
+  - horario : String
+  - precio : double
+}
+Trabajador <|-- Monitor
+Trabajador <|-- Recepcionista
+Trabajador <|-- TecnicoMantenimiento
+Identificable <|.. Trabajador
+Identificable <|.. Socio
+CentroDeportivo "1" -- "0..*" Trabajador : emplea
+Trabajador "1" *-- "1" FichaLaboral : dispone de
+CentroDeportivo "0..1" o-- "0..*" Instalacion : dispone de
+Socio "0..*" -- "0..*" Actividad : se inscribe
+Monitor "1" -- "0..*" Actividad : dirige
+Instalacion "1" -- "0..*" Actividad : se desarrolla en
+@enduml

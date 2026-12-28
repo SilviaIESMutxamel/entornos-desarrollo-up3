@@ -1,0 +1,7 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class Factura
+class Justificante
+Factura "1" *-- "1" Justificante : genera
+@enduml

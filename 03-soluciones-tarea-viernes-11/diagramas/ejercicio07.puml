@@ -1,0 +1,20 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+abstract class Producto {
+  - nombre : String
+  # precioBase : double
+  {abstract} + calcularPrecio() : double
+  + mostrarDatos() : void
+}
+class ProductoFisico {
+  - costeEnvio : double
+  + calcularPrecio() : double
+}
+class ProductoDigital {
+  - tamanoGB : double
+  + calcularPrecio() : double
+}
+Producto <|-- ProductoFisico
+Producto <|-- ProductoDigital
+@enduml

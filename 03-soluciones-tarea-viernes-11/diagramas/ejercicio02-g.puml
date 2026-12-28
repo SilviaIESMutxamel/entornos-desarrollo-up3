@@ -1,0 +1,7 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class Museo
+class Exposicion
+Museo "1" -- "0..*" Exposicion : organiza
+@enduml

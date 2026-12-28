@@ -1,0 +1,45 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class User {
+  - login
+  - password
+  - email
+  + doLogin()
+}
+class Customer {
+  - phoneNumber
+  + updateProfile()
+  + addToShoppingCart()
+  + confirmOrder()
+}
+class Administrator {
+  + addProduct()
+  + removeProduct()
+  + updateProduct()
+}
+class ShoppingCart {
+  + showCart()
+  + emptyCart()
+}
+class Order {
+  - id
+  + showOrder()
+  + sendToCustomer()
+}
+class Product {
+  - id
+  - brand
+  - model
+  - price
+  + showInfo()
+}
+User <|-- Customer
+User <|-- Administrator
+Customer "1" *-- "1" ShoppingCart : has
+Customer "1" *-- "0..*" Order : has
+ShoppingCart "0..*" o-- "0..*" Product : contains
+Order "0..*" o-- "1..*" Product : contains
+Customer ..> Product
+Administrator ..> Product
+@enduml

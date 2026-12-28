@@ -1,0 +1,7 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class Examen
+class Pregunta
+Examen "1" *-- "1..*" Pregunta : contiene
+@enduml

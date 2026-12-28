@@ -1,0 +1,35 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+abstract class Usuario {
+  - nombre : String
+  - correoElectronico : String
+  - contrasena : String
+  + iniciarSesion() : boolean
+}
+class Administrador {
+  + registrarUsuario(usuario : Usuario) : void
+}
+class Profesor {
+  + crearCurso(curso : Curso) : void
+}
+class Estudiante {
+  + matricularse(curso : Curso) : void
+}
+class Curso {
+  - codigo : String
+  - titulo : String
+  - duracion : int
+  - precio : double
+}
+class Tema {
+  - titulo : String
+  - descripcion : String
+}
+Usuario <|-- Administrador
+Usuario <|-- Profesor
+Usuario <|-- Estudiante
+Profesor "1" -- "0..*" Curso : crea
+Estudiante "0..*" -- "0..*" Curso : se matricula
+Curso "1" *-- "1..*" Tema : contiene
+@enduml

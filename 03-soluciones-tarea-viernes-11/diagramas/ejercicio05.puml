@@ -1,0 +1,36 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+abstract class Persona {
+  - nombre : String
+  - dni : String
+  + consultarDatos() : void
+}
+class Cliente {
+  - telefono : String
+  + solicitarReserva() : void
+}
+class Empleado {
+  - turno : String
+  + confirmarReserva() : void
+}
+class Reserva {
+  - codigo : int
+  - fecha : LocalDate
+  + calcularImporte() : double
+}
+class LineaReserva {
+  - horas : int
+  - precioHora : double
+}
+class Sala {
+  - nombre : String
+  - capacidad : int
+}
+Persona <|-- Cliente
+Persona <|-- Empleado
+Cliente "1" -- "0..*" Reserva : solicita
+Empleado ..> Reserva : confirma
+Reserva "1" *-- "1..*" LineaReserva
+LineaReserva "0..*" -- "1" Sala
+@enduml

@@ -1,0 +1,7 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class Curso
+class Alumno
+Curso "0..*" -- "5..30" Alumno : matricula
+@enduml

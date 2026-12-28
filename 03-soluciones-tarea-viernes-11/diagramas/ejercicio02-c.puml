@@ -1,0 +1,7 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class Medico
+class Paciente
+Medico "0..*" -- "0..*" Paciente : atiende
+@enduml
